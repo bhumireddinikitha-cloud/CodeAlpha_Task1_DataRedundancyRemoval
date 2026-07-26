@@ -1,12 +1,87 @@
-    <!DOCTYPE html>
-    <html>
-    <head><title>Data Redundancy Removal System</title></head>
-    <body style="font-family:Arial; text-align:center; padding:50px;">
-        <h1>☁️ Data Redundancy Removal System</h1>
-        <form action="/upload" method="post" enctype="multipart/form-data">
-            <input type="file" name="file" accept=".csv" required>
-            <br><br>
-            <input type="submit" value="Upload & Clean Data">
-        </form>
-    </body>
-    </html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Data Redundancy Removal - CodeAlpha</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            margin: 0;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+        .container {
+            background: white;
+            padding: 40px;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+            text-align: center;
+            width: 90%;
+            max-width: 500px;
+        }
+        h1 {
+            color: #667eea;
+            margin-bottom: 10px;
+        }
+        p {
+            color: #666;
+            margin-bottom: 30px;
+        }
+        .upload-box {
+            border: 2px dashed #667eea;
+            padding: 30px;
+            border-radius: 10px;
+            background: #f8f9ff;
+        }
+        input[type="file"] {
+            margin: 20px 0;
+            padding: 10px;
+        }
+        button {
+            background: #667eea;
+            color: white;
+            border: none;
+            padding: 12px 30px;
+            border-radius: 8px;
+            font-size: 16px;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+        button:hover {
+            background: #764ba2;
+            transform: translateY(-2px);
+        }
+        .footer {
+            margin-top: 20px;
+            font-size: 12px;
+            color: #999;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Data Redundancy Removal</h1>
+        <p>Task 1 - CodeAlpha Internship</p>
+        
+        <div class="upload-box">
+            <p><b>Upload your CSV file</b></p>
+            <p style="font-size: 14px;">The system will automatically remove duplicate rows</p>
+            
+            <form action="/upload" method="POST" enctype="multipart/form-data">
+                <input type="file" name="file" accept=".csv" required>
+                <br>
+                <button type="submit">Upload & Clean Data</button>
+            </form>
+        </div>
+        
+        <div class="footer">
+            Built with Flask | Python
+        </div>
+    </div>
+</body>
+</html>
